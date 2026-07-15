@@ -5,7 +5,7 @@ Superpowers is a complete software development methodology for your coding agent
 
 ## Quickstart
 
-Give your agent Superpowers: [Claude Code](#claude-code), [Antigravity](#antigravity), [Codex App](#codex-app), [Codex CLI](#codex-cli), [Cursor](#cursor), [Factory Droid](#factory-droid), [Gemini CLI](#gemini-cli), [GitHub Copilot CLI](#github-copilot-cli), [Kimi Code](#kimi-code), [OpenCode](#opencode), [Pi](#pi).
+Give your agent Superpowers: [Claude Code](#claude-code), [Antigravity](#antigravity), [Codex App](#codex-app), [Codex CLI](#codex-cli), [Cursor](#cursor), [Factory Droid](#factory-droid), [Gemini CLI](#gemini-cli), [GitHub Copilot CLI](#github-copilot-cli), [Kimi Code](#kimi-code), [OpenCode](#opencode), [Pi](#pi), [oh-my-pi](#oh-my-pi-omp).
 
 ## How it works
 
@@ -192,6 +192,22 @@ pi -e /path/to/superpowers
 ```
 
 The Pi package loads the Superpowers skills and a small extension that injects the `using-superpowers` bootstrap at session startup and again after compaction. Pi has native skills, so no compatibility `Skill` tool is required. Subagent and task-list tools remain optional Pi companion packages.
+
+### oh-my-pi (omp)
+
+Install Superpowers from Git through omp's native plugin manager:
+
+```bash
+omp plugin install github:obra/superpowers
+```
+
+For local development, link an absolute path to this checkout:
+
+```bash
+omp plugin link /absolute/path/to/superpowers
+```
+
+OMP uses its native manifest plus built-in lowercase `task` subagents and built-in lowercase `todo` tracking. See the [OMP installation guide](.omp/INSTALL.md) for verification, diagnostics, and removal.
 
 ## The Basic Workflow
 
